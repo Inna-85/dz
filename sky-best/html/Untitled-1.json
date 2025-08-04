@@ -1,0 +1,19 @@
+{
+    "name":"inna",
+    "city":"bogdanovich",
+    "driversLicense":"true",
+    "films":[
+        {"firstFilm":"titanik",
+    "genre":"drama",
+"rating":5
+},
+{"secondFilm":"krasotka",
+"genre":"melodrama",
+"rating":7
+},
+{"thirdFilm":"metro",
+"genre":"triller",
+"rating":10
+}
+    ]
+}
